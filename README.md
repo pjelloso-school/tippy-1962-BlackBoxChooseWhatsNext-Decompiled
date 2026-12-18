@@ -83,3 +83,7 @@ npm run preview
 ```
 
 Vite writes the built site to `dist/`; `npm run preview` serves that build locally. To rebuild a different snapshot, use its matching branch from the map above and run the same commands separately.
+
+## AI contribution transparency
+
+This repository includes contributions from [@junie-agent](https://github.com/junie-agent), JetBrains' AI coding agent. @junie-agent's contribution to this README update is recorded in the commit's `Co-authored-by` metadata.
