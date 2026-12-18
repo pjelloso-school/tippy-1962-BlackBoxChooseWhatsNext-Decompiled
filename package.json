@@ -1,0 +1,20 @@
+{
+  "name": "tipshittesthtml",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "prettier": "^3.9.5",
+    "vite": "^8.1.5"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}

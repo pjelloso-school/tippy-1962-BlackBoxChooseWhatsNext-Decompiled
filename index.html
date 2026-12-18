@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Choose What's Next</title>
+    <link rel="stylesheet" href="./src/styles/app.css" />
+  </head>
+  <body>
+    <video id="camera" autoplay muted playsinline webkit-playsinline></video
+    ><canvas id="view"></canvas>
+    <div id="welcome">
+      <div>
+        <h1>Unbox another world</h1>
+        <button id="start" class="yellow">Start camera</button>
+        <p id="error" role="alert"></p>
+      </div>
+    </div>
+    <div id="hud" hidden>
+      <div class="top">
+        <button id="close" class="round" aria-label="Close camera">×</button>
+        <div class="tools">
+          <button id="delay" class="round" aria-label="Countdown off">0s</button
+          ><button
+            id="sound"
+            class="round"
+            aria-label="Mute sounds"
+            aria-pressed="true"
+          >
+            ♫
+          </button>
+        </div>
+      </div>
+      <div id="status" role="status">Scan the box</div>
+      <div id="bottom">
+        <div id="caption"></div>
+        <div class="worlds" role="group" aria-label="Choose a filter">
+          <button
+            id="spaceWorld"
+            class="selected"
+            aria-pressed="true"
+            aria-label="Space"
+            title="Space"
+          >
+            🛸</button
+          ><button
+            id="dayWorld"
+            aria-pressed="false"
+            aria-label="Celestial &amp; Paskong Pinoy – Daylight"
+            title="Celestial &amp; Paskong Pinoy – Daylight"
+          >
+            ☀️</button
+          ><button
+            id="winterWorld"
+            aria-pressed="false"
+            aria-label="Winter Wonderland"
+            title="Winter Wonderland"
+          >
+            ❄️</button
+          ><button
+            id="magicalWorld"
+            aria-pressed="false"
+            aria-label="Magical"
+            title="Magical"
+          >
+            ✨</button
+          ><button
+            id="photoForestWorld"
+            aria-pressed="false"
+            aria-label="Forest"
+            title="Forest"
+          >
+            🌳
+          </button>
+        </div>
+        <div class="modes">
+          <button id="photoMode" class="selected">PHOTO</button
+          ><button id="videoMode">VIDEO</button>
+        </div>
+        <div id="timer"></div>
+        <div class="capture-row">
+          <button id="gallery" class="side" aria-label="Last capture" disabled>
+            ▧</button
+          ><button id="shutter" aria-label="Take photo"><span></span></button
+          ><button id="switchCamera" class="side" aria-label="Switch camera">
+            ↻
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="count" hidden><span>3</span></div>
+    <div id="review" hidden>
+      <img id="photoPreview" alt="Captured photo" hidden /><video
+        id="videoPreview"
+        playsinline
+        controls
+        hidden
+      ></video>
+      <div class="top">
+        <button id="back" class="round" aria-label="Back to camera">‹</button
+        ><span class="pill">Preview</span
+        ><span class="review-spacer" aria-hidden="true"></span>
+      </div>
+      <div id="reviewBottom">
+        <div class="actions">
+          <button id="save" class="yellow">Save</button
+          ><button id="share">Share</button>
+        </div>
+        <button id="retake">Retake</button>
+      </div>
+    </div>
+    <div id="toast" hidden><span></span></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
