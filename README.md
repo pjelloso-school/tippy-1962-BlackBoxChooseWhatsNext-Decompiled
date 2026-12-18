@@ -6,7 +6,7 @@ otherwise, read on for the AI audit of ChatGPT sloppah.
 
 ## AI contribution transparency
 
-This repository includes contributions from Junie, JetBrains' AI coding agent. Junie's contribution to this README update is recorded in the commit's `Co-authored-by` metadata.
+This repository includes contributions from [@junie-agent](https://github.com/junie-agent), JetBrains' AI coding agent. @junie-agent's contribution to this README update is recorded in the commit's `Co-authored-by` metadata.
 
 # AI-Generation Audit: Choose What's Next
 
