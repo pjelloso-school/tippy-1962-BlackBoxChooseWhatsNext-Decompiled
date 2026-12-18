@@ -70,6 +70,6 @@ The Android application ID is `com.choosethatsnext.app`.
 
 ## Source snapshot downloads
 
-The standalone HTML snapshots and audit report are available from the [Downloads release](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/tag/downloads-v1). These are source/reference files, not Android APK downloads.
+The standalone HTML snapshots and audit report are available from the [Downloads release](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/tag/downloads-v1).
 
 A pre-compiled Android APK is available under [Releases](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/tag/downloads-v1) as `pre-compiledTIPslop.apk`.
