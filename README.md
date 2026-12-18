@@ -73,3 +73,7 @@ The Android application ID is `com.choosethatsnext.app`.
 The standalone HTML snapshots and audit report are available from the [Downloads release](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/tag/downloads-v1).
 
 A pre-compiled Android APK is available under [Releases](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/tag/downloads-v1) as `pre-compiledTIPslop.apk`.
+
+## AI contribution transparency
+
+This repository includes contributions from [@junie-agent](https://github.com/junie-agent), JetBrains' AI coding agent. @junie-agent's contribution to this README update is recorded in the commit's `Co-authored-by` metadata.
