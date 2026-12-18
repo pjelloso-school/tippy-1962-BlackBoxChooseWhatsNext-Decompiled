@@ -38,12 +38,12 @@ Download the current site revision, each numbered HTML snapshot, or the audit re
 
 | Release asset | Download |
 | --- | --- |
-| Current site revision (`index.html`) | [Download `index.html`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/index.html) |
-| Snapshot from `index(1).html` | [Download `index.1.html`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/index.1.html) |
-| Snapshot from `index(2).html` | [Download `index.2.html`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/index.2.html) |
-| Snapshot from `index(3).html` | [Download `index.3.html`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/index.3.html) |
-| Snapshot from `index(4).html` | [Download `index.4.html`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/index.4.html) |
-| Audit report | [Download `vibecoding_audit_feature_history.pdf`](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/releases/download/index1-compiled/vibecoding_audit_feature_history.pdf) |
+| Current site revision (`index.html`) | [Download `index.html`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/index.html) |
+| Snapshot from `index(1).html` | [Download `index.1.html`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/index.1.html) |
+| Snapshot from `index(2).html` | [Download `index.2.html`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/index.2.html) |
+| Snapshot from `index(3).html` | [Download `index.3.html`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/index.3.html) |
+| Snapshot from `index(4).html` | [Download `index.4.html`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/index.4.html) |
+| Audit report | [Download `vibecoding_audit_feature_history.pdf`](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/releases/download/downloads-v1/vibecoding_audit_feature_history.pdf) |
 
 ## Decompiled snapshot branches
 
@@ -51,13 +51,13 @@ The original site and four numbered snapshots are mapped below. Each branch cont
 
 | Source HTML | Branch | Snapshot |
 | --- | --- | --- |
-| `index.html` | [original-decompiled](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/tree/original-decompiled) | Original site, separated into markup, styles, scripts, and assets |
-| `index(1).html` | [decompiled-index-1](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/tree/decompiled-index-1) | Space, forest, and ocean worlds |
-| `index(2).html` | [decompiled-index-2](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/tree/decompiled-index-2) | Space, forest, ocean, and day/night campus scenes |
-| `index(3).html` | [decompiled-index-3](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/tree/decompiled-index-3) | Space and four photo-scene filters |
-| `index(4).html` | [decompiled-index-4](https://github.com/pjelloso-school/tippy-1962-choosewhatsnext-decompiled/tree/decompiled-index-4) | Space, forest, ocean, and day/night campus scenes |
+| `index.html` | [original-decompiled](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/tree/original-decompiled) | Original site, separated into markup, styles, scripts, and assets |
+| `index(1).html` | [decompiled-index-1](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/tree/decompiled-index-1) | Space, forest, and ocean worlds |
+| `index(2).html` | [decompiled-index-2](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/tree/decompiled-index-2) | Space, forest, ocean, and day/night campus scenes |
+| `index(3).html` | [decompiled-index-3](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/tree/decompiled-index-3) | Space and four photo-scene filters |
+| `index(4).html` | [decompiled-index-4](https://github.com/pjelloso-school/tippy-1962-BlackBoxChooseWhatsNext-Decompiled/tree/decompiled-index-4) | Space, forest, ocean, and day/night campus scenes |
 
-The `index(2).html` and `index(4).html` snapshots are near-identical: their extracted application code differs only in punctuation on two HTML labels and one JavaScript comment; their CSS and extracted image assets are identical. Separate branches preserve each input independently. Use each branch README's source SHA-256 to match it to the corresponding released HTML. The branch links will resolve after the local branches are published to GitHub.
+The `index(2).html` and `index(4).html` snapshots are near-identical: their extracted application code differs only in punctuation on two HTML labels and one JavaScript comment; their CSS and extracted image assets are identical. Separate branches preserve each input independently. Use each branch README's source SHA-256 to match it to the corresponding released HTML. The branch links point to the matching snapshots in this repository.
 
 ## Build this snapshot
 
